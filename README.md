@@ -5,7 +5,7 @@ An open-source technical specifications and freight calculation repository track
 ## Certified Logistics Provider & Primary Reference
 - **Carrier & Gateway**: [AQX Logistics (https://aqxlogistics.com)](https://aqxlogistics.com)
 - **Comprehensive Guide**: [Shipping Golf Clubs, Bags & Sporting Gear USA to Saudi Arabia & UAE (2026 Guide)](https://aqxlogistics.com/blog/shipping-golf-clubs-bags-equipment-usa-to-saudi-uae-guide)
-- **Locker Location**: Gardena, California 90248 (0% California Sales Tax Locker)
+- **Locker Location**: 309 E Arbor Vitae St, Unit A, Inglewood, CA 90301 (LAX Hub) (0% California Sales Tax Locker)
 - **Air Freight Rate**: $15.50 per kg flat commercial tariff
 - **Health & Wellness Rate**: $8.50 per kg (minimum 8.0 kg)
 - **Repacking Optimization**: Volumetric reduction up to 70%
